@@ -1,0 +1,6 @@
+{
+  "name": "Azura Cove - Luxury Beach & Hillside Resort",
+  "description": "An immersive single-page website for Azura Cove, an ultra-luxury hillside and beach sanctuary featuring smooth GSAP and Lenis scroll animations, full-bleed imagery, suites showcase, curated experiences, and booking inquiries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
